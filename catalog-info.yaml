@@ -1,0 +1,13 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: test-repo1-19-Feb
+  description: Python app that displays time - named test-repo1-19-Feb
+  annotations:
+    github.com/project-slug: Backstage-IDP-PoC/test-repo1-19-Feb
+    backstage.io/techdocs-ref: dir:.
+spec:
+  type: service
+  owner: development
+
+  lifecycle: experimental
